@@ -245,6 +245,16 @@ DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada
 LOCATION:Pabellón Barris Nord
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Heredia 21 FS vs CV AV El Torcal
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+DTSTAMP:20261201T030107Z
+UID:20261214-Heredia21FSvsCVAVElTorcal@sportsmlg.com
+DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
+ F.S. (Málaga) - J6)
+LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Pallacanestro Reggiana vs Unicaja
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
