@@ -218,16 +218,6 @@ DESCRIPTION:Próximo partido Málaga CF (Copa del Rey - Jornada 4)
 LOCATION:Estadio La Isla
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CF Arriate vs Heredia 21 FS
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-DTSTAMP:20261118T131914Z
-UID:20261206-CFArriatevsHeredia21FS@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J7) (Hora por confirmar)
-LOCATION:Pabellón Municipal de Arriate\, Málaga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sevilla FC vs Málaga CF
 DTSTART:20261207T200000Z
 DTEND:20261207T220000Z
@@ -235,6 +225,16 @@ DTSTAMP:20261118T102604Z
 UID:20261207-SevillaFCvsMálagaCF@sportsmlg.com
 DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 15)
 LOCATION:Ramón Sánchez-Pizjuán
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CF Arriate vs Heredia 21 FS
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+DTSTAMP:20261201T114608Z
+UID:20261208-CFArriatevsHeredia21FS@sportsmlg.com
+DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
+ F.S. (Málaga) - J7)
+LOCATION:Pabellón Municipal de Arriate\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Málaga CF vs FC Barcelona

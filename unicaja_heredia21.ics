@@ -195,16 +195,6 @@ DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior
 LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CF Arriate vs Heredia 21 FS
-DTSTART:20261206T020000Z
-DTEND:20261206T040000Z
-DTSTAMP:20261118T131914Z
-UID:20261206-CFArriatevsHeredia21FS@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J7) (Hora por confirmar)
-LOCATION:Pabellón Municipal de Arriate\, Málaga
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Unicaja vs Valencia Basket
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
@@ -213,6 +203,16 @@ UID:20261206-UnicajavsValenciaBasket@sportsmlg.com
 DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
  10))
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CF Arriate vs Heredia 21 FS
+DTSTART:20261208T180000Z
+DTEND:20261208T200000Z
+DTSTAMP:20261201T114608Z
+UID:20261208-CFArriatevsHeredia21FS@sportsmlg.com
+DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
+ F.S. (Málaga) - J7)
+LOCATION:Pabellón Municipal de Arriate\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UCAM Murcia vs Unicaja
