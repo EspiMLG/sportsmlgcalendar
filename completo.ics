@@ -436,6 +436,16 @@ DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Liga Re
 LOCATION:Palabigi
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CE Europa vs Málaga CF
+DTSTART:20261216T020000Z
+DTEND:20261216T040000Z
+DTSTAMP:20261204T210834Z
+UID:20261216-CEEuropavsMálagaCF@sportsmlg.com
+DESCRIPTION:Próximo partido Málaga CF (Copa del Rey - Jornada 5) (Hora p
+ or confirmar)
+LOCATION:Camp Municipal de Futbol Nou Sardenya
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Unicaja vs Asisa Joventut
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z

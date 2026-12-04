@@ -176,6 +176,16 @@ DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 16)
 LOCATION:Estadio La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CE Europa vs Málaga CF
+DTSTART:20261216T020000Z
+DTEND:20261216T040000Z
+DTSTAMP:20261204T210834Z
+UID:20261216-CEEuropavsMálagaCF@sportsmlg.com
+DESCRIPTION:Próximo partido Málaga CF (Copa del Rey - Jornada 5) (Hora p
+ or confirmar)
+LOCATION:Camp Municipal de Futbol Nou Sardenya
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rayo Vallecano vs Málaga CF
 DTSTART:20261220T130000Z
 DTEND:20261220T150000Z
