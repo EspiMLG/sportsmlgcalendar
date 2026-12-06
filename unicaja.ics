@@ -135,13 +135,13 @@ DESCRIPTION:Resultado Unicaja: 71 - 94 | Liga Endesa (Liga Regular\, Jorna
 LOCATION:Coliseum Burgos
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Unicaja vs Valencia Basket
+SUMMARY:Unicaja vs Valencia Basket (87 - 101)
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261206T205221Z
 UID:20261206-UnicajavsValenciaBasket@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
- 10))
+DESCRIPTION:Resultado Unicaja: 87 - 101 | Liga Endesa (Liga Regular\, Jorn
+ ada 10)
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
