@@ -145,13 +145,13 @@ DESCRIPTION:Resultado Unicaja: 87 - 101 | Liga Endesa (Liga Regular\, Jorn
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UCAM Murcia vs Unicaja
+SUMMARY:UCAM Murcia vs Unicaja (85 - 77)
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261211T060603Z
 UID:20261210-UCAMMurciavsUnicaja@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
- 11))
+DESCRIPTION:Resultado Unicaja: 85 - 77 | Liga Endesa (Liga Regular\, Jorna
+ da 11)
 LOCATION:Palacio Municipal de Deportes de Murcia
 END:VEVENT
 BEGIN:VEVENT

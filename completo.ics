@@ -377,14 +377,24 @@ DESCRIPTION:Resultado Heredia 21 FS: 3 - 2 | 2ª Andaluza Femenina Sénior
 LOCATION:Pabellón Municipal de Arriate\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:UCAM Murcia vs Unicaja
+SUMMARY:UCAM Murcia vs Unicaja (85 - 77)
 DTSTART:20261210T200000Z
 DTEND:20261210T220000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261211T060603Z
 UID:20261210-UCAMMurciavsUnicaja@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
- 11))
+DESCRIPTION:Resultado Unicaja: 85 - 77 | Liga Endesa (Liga Regular\, Jorna
+ da 11)
 LOCATION:Palacio Municipal de Deportes de Murcia
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club Torremolinos FS vs Heredia 21 FS
+DTSTART:20261211T181500Z
+DTEND:20261211T201500Z
+DTSTAMP:20261211T060603Z
+UID:20261211-ClubTorremolinosFSvsHeredia21FS@sportsmlg.com
+DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
+ F.S. (Málaga) - J8)
+LOCATION:Pabellón Municipal San Miguel\, Torremolinos (Málaga)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Málaga CF vs FC Barcelona
@@ -394,16 +404,6 @@ DTSTAMP:20261124T001649Z
 UID:20261212-MálagaCFvsFCBarcelona@sportsmlg.com
 DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 16)
 LOCATION:Estadio La Rosaleda\, Málaga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club Torremolinos FS vs Heredia 21 FS
-DTSTART:20261213T020000Z
-DTEND:20261213T040000Z
-DTSTAMP:20261118T131914Z
-UID:20261213-ClubTorremolinosFSvsHeredia21FS@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J8) (Hora por confirmar)
-LOCATION:Pabellón Municipal San Miguel\, Torremolinos (Málaga)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:iLERNA Lleida vs Unicaja
