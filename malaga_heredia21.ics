@@ -237,13 +237,13 @@ DESCRIPTION:Resultado Heredia 21 FS: 3 - 2 | 2ª Andaluza Femenina Sénior
 LOCATION:Pabellón Municipal de Arriate\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Club Torremolinos FS vs Heredia 21 FS
+SUMMARY:Club Torremolinos FS vs Heredia 21 FS (2 - 3)
 DTSTART:20261211T181500Z
 DTEND:20261211T201500Z
-DTSTAMP:20261211T060603Z
+DTSTAMP:20261212T060504Z
 UID:20261211-ClubTorremolinosFSvsHeredia21FS@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J8)
+DESCRIPTION:Resultado Heredia 21 FS: 2 - 3 | 2ª Andaluza Femenina Sénior
+  F.S. (Málaga) - J8
 LOCATION:Pabellón Municipal San Miguel\, Torremolinos (Málaga)
 END:VEVENT
 BEGIN:VEVENT
