@@ -406,13 +406,13 @@ DESCRIPTION:Resultado Málaga CF: 0 - 6 | LALIGA EA SPORTS - Jornada 16
 LOCATION:Estadio La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:iLERNA Lleida vs Unicaja
+SUMMARY:iLERNA Lleida vs Unicaja (90 - 84)
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261214T035824Z
 UID:20261213-iLERNALleidavsUnicaja@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
- 12))
+DESCRIPTION:Resultado Unicaja: 90 - 84 | Liga Endesa (Liga Regular\, Jorna
+ da 12)
 LOCATION:Pabellón Barris Nord
 END:VEVENT
 BEGIN:VEVENT
