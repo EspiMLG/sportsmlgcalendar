@@ -1,4 +1,5 @@
 import os
+import re
 import tempfile
 import datetime as dt
 import pytest
@@ -32,6 +33,7 @@ def test_limpiar_y_normalizar_nombres_equipos():
     assert mc.normalizar_nombre_equipo("Alaves", "futbol") == "Deportivo Alavés"
     assert mc.normalizar_nombre_equipo("Alcazar", "futbol") == "Alcázar"
     assert mc.normalizar_nombre_equipo("Espanyol", "futbol") == "RCD Espanyol de Barcelona"
+    assert mc.normalizar_nombre_equipo("Ath Bilbao", "futbol") == "Athletic Club"
 
     # Normalización canónica Basket
     assert mc.normalizar_nombre_equipo("Unicaja Baloncesto", "basket") == "Unicaja"
@@ -87,11 +89,15 @@ def test_resolver_pabellon_futsal():
         "Málaga - Carranque Ciudad Deportiva (Pabellón) (PQ)",
     ) == mc.PABELLON_HEREDIA21_LOCAL
 
-    # Si RFAF designa otro campo específico en la jornada (ej. J4 en Algarrobo o J3 en Malvaloca)
+    # Si RFAF designa otro campo específico en la jornada (ej. J4 en Algarrobo o J3/J9 en Malvaloca)
     assert "La Vega" in mc.resolver_pabellon_futsal(
         "CLUB DEPORTIVO HEREDIA 21 FS",
         "Algarrobo - La Vega Pabellón Municipal (Pabellón) (P)",
     )
+    assert mc.resolver_pabellon_futsal(
+        "CLUB DEPORTIVO HEREDIA 21 FS",
+        "Pista PISTA EXTERIOR - COMPLEJO DEPORTIVO DE MALVALOCA (MÁLAGA) (XC)",
+    ) == "Complejo Deportivo de Malvaloca (Pista Ext.), Málaga"
     assert "Malvaloca" in mc.resolver_pabellon_futsal(
         "CLUB DEPORTIVO CAMPILLOS FUTBOL SALA FEMENINO",
         "Pista PISTA EXTERIOR - COMPLEJO DEPORTIVO DE MALVALOCA (MÁLAGA) (XC)",
@@ -417,6 +423,73 @@ def test_reconciliacion_ics_cambio_fecha_y_resultado():
         assert "Martín Carpena" in locations["20261206-UnicajavsValenciaBasket@sportsmlg.com"]
 
 
+def test_reconciliacion_ics_partido_aplazado_misma_jornada():
+    with tempfile.TemporaryDirectory() as tmpdir:
+        ruta_ics = os.path.join(tmpdir, "test_aplazado.ics")
+
+        # Partido inicial en J6 el 30/11 + otro partido de otra competición con misma jornada J6
+        eventos_iniciales = [
+            {
+                "fecha_hora_inicio": "2026-11-30T20:00:00+00:00",
+                "fecha_hora_fin": "2026-11-30T22:00:00+00:00",
+                "estadio": mc.PABELLON_HEREDIA21_LOCAL,
+                "name": "Heredia 21 FS vs CV AV El Torcal",
+                "descripcion": "Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior F.S. (Málaga) - J6)",
+                "deporte": "futsal",
+                "hora_confirmada": True,
+            },
+            {
+                "fecha_hora_inicio": "2026-11-10T19:00:00+00:00",
+                "fecha_hora_fin": "2026-11-10T21:00:00+00:00",
+                "estadio": mc.PABELLON_UNICAJA_LOCAL,
+                "name": "Unicaja vs La Laguna Tenerife",
+                "descripcion": "Resultado Unicaja: 80 - 75 | Liga Endesa (Liga Regular, Jornada 6)",
+                "resultado": "80 - 75",
+                "deporte": "basket",
+                "hora_confirmada": True,
+            },
+        ]
+        mc.generar_archivo_ics(eventos_iniciales, ruta_ics)
+
+        # J6 de Heredia 21 se aplaza 14 días (>12) al 14/12 y ya tiene resultado;
+        # Unicaja juega contra el mismo rival en otra competición distinta (BCL Jornada 6)
+        eventos_actualizados = [
+            {
+                "fecha_hora_inicio": "2026-12-14T20:00:00+00:00",
+                "fecha_hora_fin": "2026-12-14T22:00:00+00:00",
+                "estadio": mc.PABELLON_HEREDIA21_LOCAL,
+                "name": "Heredia 21 FS vs CV AV El Torcal",
+                "descripcion": "Resultado Heredia 21 FS: 10 - 0 | 2ª Andaluza Femenina Sénior F.S. (Málaga) - J6",
+                "resultado": "10 - 0",
+                "deporte": "futsal",
+                "hora_confirmada": True,
+            },
+            {
+                "fecha_hora_inicio": "2026-12-15T19:30:00+00:00",
+                "fecha_hora_fin": "2026-12-15T21:30:00+00:00",
+                "estadio": mc.PABELLON_UNICAJA_LOCAL,
+                "name": "Unicaja vs La Laguna Tenerife",
+                "descripcion": "Próximo partido Unicaja (Basketball Champions League (Liga Regular, Jornada 6))",
+                "deporte": "basket",
+                "hora_confirmada": True,
+            },
+        ]
+        mc.generar_archivo_ics(eventos_actualizados, ruta_ics)
+
+        with open(ruta_ics, "rb") as f:
+            cal = Calendar.from_ical(f.read())
+        vevents = [c for c in cal.walk() if c.name == "VEVENT"]
+        uids = [str(v.get("uid")) for v in vevents]
+
+        # El partido aplazado del 30/11 debe haber sido reemplazado por el del 14/12,
+        # mientras que los dos partidos de Unicaja en competiciones distintas deben convivir.
+        assert "20261214-Heredia21FSvsCVAVElTorcal@sportsmlg.com" in uids
+        assert "20261130-Heredia21FSvsCVAVElTorcal@sportsmlg.com" not in uids
+        assert "20261110-UnicajavsLaLagunaTenerife@sportsmlg.com" in uids
+        assert "20261215-UnicajavsLaLagunaTenerife@sportsmlg.com" in uids
+        assert len(vevents) == 3
+
+
 def test_generar_todos_los_calendarios_ics_modulares():
     with tempfile.TemporaryDirectory() as tmpdir:
         eventos_mix = [
@@ -493,6 +566,7 @@ def test_integracion_partidos_ics_real():
     partidos_unicaja = 0
     partidos_malaga = 0
     partidos_heredia21 = 0
+    partidos_heredia21_local_ruzafa = 0
     ventana_enfrentamientos = {}
 
     for ev in vevents:
@@ -522,9 +596,18 @@ def test_integracion_partidos_ics_real():
         if "Heredia 21 FS" in summary:
             partidos_heredia21 += 1
             if summary.startswith("Heredia 21 FS vs "):
-                assert (
-                    "Rubén Ruzafa" in location or "La Vega" in location
-                ), f"Heredia 21 local sin Rubén Ruzafa ni campo RFAF designado: {summary} -> {location}"
+                loc_lower = location.lower()
+                assert "carranque" not in loc_lower, (
+                    f"Heredia 21 local conserva el placeholder obsoleto de Carranque: {summary} -> {location}"
+                )
+                assert "pabellón de heredia" not in loc_lower and "pabellon de heredia" not in loc_lower, (
+                    f"Heredia 21 local con pabellón genérico sin resolver: {summary} -> {location}"
+                )
+                assert not re.search(r"\((?:PQ|XC|P|C|H|T|A|S)\)\s*$", location, flags=re.IGNORECASE), (
+                    f"Heredia 21 local con código de superficie RFAF sin limpiar: {summary} -> {location}"
+                )
+                if "Rubén Ruzafa" in location:
+                    partidos_heredia21_local_ruzafa += 1
 
         # 3. Verificar que no existen partidos duplicados en una ventana de ±12 días
         titulo_base = summary.split(" (")[0].strip()
@@ -540,5 +623,8 @@ def test_integracion_partidos_ics_real():
     assert partidos_unicaja >= 30, f"Se esperaban >=30 partidos de Unicaja, hay {partidos_unicaja}"
     assert partidos_malaga >= 30, f"Se esperaban >=30 partidos del Málaga CF, hay {partidos_malaga}"
     assert partidos_heredia21 >= 15, f"Se esperaban >=15 partidos de Heredia 21 FS, hay {partidos_heredia21}"
+    assert partidos_heredia21_local_ruzafa >= 1, (
+        "Se esperaba al menos un partido local de Heredia 21 FS en Pabellón Cubierto Rubén Ruzafa"
+    )
 
 

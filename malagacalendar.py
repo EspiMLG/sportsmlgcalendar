@@ -138,6 +138,8 @@ ALIAS_EQUIPOS_FUTBOL = {
     "osasuna": "CA Osasuna",
     "ca osasuna": "CA Osasuna",
     "athletic": "Athletic Club",
+    "ath bilbao": "Athletic Club",
+    "ath. bilbao": "Athletic Club",
     "athletic bilbao": "Athletic Club",
     "athletic club": "Athletic Club",
     "sevilla": "Sevilla FC",
@@ -1934,6 +1936,37 @@ def _normalizar_partido_entrada(partido):
     return copia
 
 
+def _extraer_clave_competicion_jornada(descripcion):
+    """
+    Extrae una clave normalizada de competición + jornada desde la descripción de un evento
+    (solo cuando figura una jornada numérica explícita como 'J6' o 'Jornada 14'), para
+    reconciliar partidos aplazados más de 12 días sin mezclar competiciones distintas.
+    """
+    if not descripcion:
+        return None
+    texto = " ".join(str(descripcion).split())
+    texto = re.sub(r"\s*\(Hora por confirmar\)\s*$", "", texto, flags=re.IGNORECASE).strip()
+
+    comp_raw = ""
+    if " | " in texto:
+        comp_raw = texto.split(" | ", 1)[1].strip()
+    else:
+        m_par = re.search(r"\((.+)\)\s*$", texto)
+        if m_par:
+            comp_raw = m_par.group(1).strip()
+
+    if not comp_raw:
+        return None
+
+    comp_norm = _quitar_acentos(comp_raw.lower())
+    if not re.search(r"\b(?:jornada\s*|j\.?\s*)(\d+)\b", comp_norm):
+        return None
+
+    comp_norm = re.sub(r"\b(?:jornada\s*|j\.?\s*)(\d+)\b", r"j\1", comp_norm)
+    comp_norm = re.sub(r"\s+", " ", comp_norm).strip()
+    return comp_norm
+
+
 def generar_archivo_ics(
     lista_partidos,
     nombre_archivo="partidos.ics",
@@ -1957,7 +1990,7 @@ def generar_archivo_ics(
 
     print(f"Procesando {len(partidos_normalizados)} eventos recién scrapeados para {nombre_archivo}...")
     nuevos_eventos_dict = {}
-    nuevos_meta = []  # Lista de (uid, fecha_date, name_normalizado, tiene_resultado, hora_confirmada)
+    nuevos_meta = []  # Lista de (uid, fecha_date, name_normalizado, tiene_resultado, hora_confirmada, clave_cj)
 
     # Prioridad: 1) Con resultado final, 2) Con hora confirmada, 3) Hora por confirmar
     def _prioridad_partido(x):
@@ -1986,15 +2019,6 @@ def generar_archivo_ics(
                 "Hora por confirmar" not in partido.get('descripcion', '')
             )
 
-            # Evitar que un evento duplicado de la misma semana pise a uno ya procesado con mayor prioridad
-            duplicado_en_ventana = False
-            for _, f_prev, name_prev, _, _ in nuevos_meta:
-                if name_prev == partido['name'] and abs((fecha_madrid_date - f_prev).days) <= 12:
-                    duplicado_en_ventana = True
-                    break
-            if duplicado_en_ventana:
-                continue
-
             evento = Event()
             titulo = partido['name']
             descripcion = partido.get('descripcion', '')
@@ -2002,6 +2026,19 @@ def generar_archivo_ics(
                 titulo = f"{partido['name']} ({partido['resultado']})"
                 if "Próximo partido" in descripcion:
                     descripcion = descripcion.replace("Próximo partido", "Resultado")
+
+            clave_cj = _extraer_clave_competicion_jornada(descripcion)
+
+            # Evitar que un evento duplicado de la misma semana o misma jornada aplazada pise a uno con mayor prioridad
+            duplicado_en_ventana = False
+            for _, f_prev, name_prev, _, _, cj_prev in nuevos_meta:
+                if name_prev == partido['name']:
+                    dias_dif = abs((fecha_madrid_date - f_prev).days)
+                    if dias_dif <= 12 or (clave_cj and cj_prev == clave_cj and dias_dif <= 180):
+                        duplicado_en_ventana = True
+                        break
+            if duplicado_en_ventana:
+                continue
 
             fecha_inicio_str = fecha_madrid_date.strftime('%Y%m%d')
             uid_base = f"{fecha_inicio_str}-{partido['name'].replace(' ', '')}"
@@ -2031,7 +2068,7 @@ def generar_archivo_ics(
             evento.add('uid', uid)
 
             nuevos_eventos_dict[uid] = evento
-            nuevos_meta.append((uid, fecha_madrid_date, partido['name'], tiene_resultado, hora_confirmada))
+            nuevos_meta.append((uid, fecha_madrid_date, partido['name'], tiene_resultado, hora_confirmada, clave_cj))
         except Exception as e:
             print(f"ERROR al generar evento para {partido.get('name', 'Partido Desconocido')}: {e}")
             continue
@@ -2040,7 +2077,7 @@ def generar_archivo_ics(
     # Mantenemos eventos previos de respaldo SOLO si:
     # 1) No están corruptos (ej. 'Advancing to next round' o '(Esp)')
     # 2) Pertenecen a los deportes permitidos de este archivo .ics
-    # 3) No han sido reemplazados por el mismo partido en una fecha actualizada (±12 días)
+    # 3) No han sido reemplazados por el mismo partido en una fecha actualizada (±12 días o misma competición/jornada)
     eventos_fusionados = {}
     for uid_prev, comp_prev in eventos_previos.items():
         if uid_prev in nuevos_eventos_dict:
@@ -2051,12 +2088,15 @@ def generar_archivo_ics(
         if deportes_permitidos and dep_prev not in deportes_permitidos:
             continue
 
+        cj_prev = _extraer_clave_competicion_jornada(str(comp_prev.get("description", "")))
         reemplazado = False
         if f_prev and par_prev:
-            for uid_nuevo, f_nuevo, name_nuevo, _, _ in nuevos_meta:
-                if name_nuevo == par_prev and abs((f_nuevo - f_prev).days) <= 12:
-                    reemplazado = True
-                    break
+            for uid_nuevo, f_nuevo, name_nuevo, _, _, cj_nuevo in nuevos_meta:
+                if name_nuevo == par_prev:
+                    dias_dif = abs((f_nuevo - f_prev).days)
+                    if dias_dif <= 12 or (cj_prev and cj_nuevo == cj_prev and dias_dif <= 180):
+                        reemplazado = True
+                        break
         if not reemplazado:
             # Si el evento previo tenía un estadio genérico antiguo ("Pabellón por confirmar", "Estadio Visitante"),
             # lo actualizamos automáticamente con nuestro resolvedor de recintos
