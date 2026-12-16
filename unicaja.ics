@@ -165,13 +165,13 @@ DESCRIPTION:Resultado Unicaja: 90 - 84 | Liga Endesa (Liga Regular\, Jorna
 LOCATION:Pabellón Barris Nord
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pallacanestro Reggiana vs Unicaja
+SUMMARY:Pallacanestro Reggiana vs Unicaja (73 - 74)
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261216T093025Z
 UID:20261215-PallacanestroReggianavsUnicaja@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Liga Re
- gular\, Jornada 5))
+DESCRIPTION:Resultado Unicaja: 73 - 74 | Basketball Champions League (Liga
+  Regular\, Jornada 5)
 LOCATION:Palabigi
 END:VEVENT
 BEGIN:VEVENT

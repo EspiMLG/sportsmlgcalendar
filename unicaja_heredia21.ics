@@ -185,16 +185,6 @@ DESCRIPTION:Resultado Unicaja: 71 - 94 | Liga Endesa (Liga Regular\, Jorna
 LOCATION:Coliseum Burgos
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heredia 21 FS vs CV AV El Torcal
-DTSTART:20261130T200000Z
-DTEND:20261130T220000Z
-DTSTAMP:20261125T132734Z
-UID:20261130-Heredia21FSvsCVAVElTorcal@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J6)
-LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Unicaja vs Valencia Basket (87 - 101)
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
@@ -245,23 +235,23 @@ DESCRIPTION:Resultado Unicaja: 90 - 84 | Liga Endesa (Liga Regular\, Jorna
 LOCATION:Pabellón Barris Nord
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heredia 21 FS vs CV AV El Torcal
+SUMMARY:Heredia 21 FS vs CV AV El Torcal (10 - 0)
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261201T030107Z
+DTSTAMP:20261216T093025Z
 UID:20261214-Heredia21FSvsCVAVElTorcal@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J6)
+DESCRIPTION:Resultado Heredia 21 FS: 10 - 0 | 2ª Andaluza Femenina Sénio
+ r F.S. (Málaga) - J6
 LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Pallacanestro Reggiana vs Unicaja
+SUMMARY:Pallacanestro Reggiana vs Unicaja (73 - 74)
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261216T093025Z
 UID:20261215-PallacanestroReggianavsUnicaja@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Liga Re
- gular\, Jornada 5))
+DESCRIPTION:Resultado Unicaja: 73 - 74 | Basketball Champions League (Liga
+  Regular\, Jornada 5)
 LOCATION:Palabigi
 END:VEVENT
 BEGIN:VEVENT
@@ -276,13 +266,13 @@ LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heredia 21 FS vs CD Sampedreño Futsal
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-DTSTAMP:20261125T132734Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+DTSTAMP:20261216T093025Z
 UID:20261220-Heredia21FSvsCDSampedreñoFutsal@sportsmlg.com
 DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J9) (Hora por confirmar)
-LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
+ F.S. (Málaga) - J9)
+LOCATION:Complejo Deportivo de Malvaloca (Pista Ext.)\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Unicaja vs BC Juventus Utena

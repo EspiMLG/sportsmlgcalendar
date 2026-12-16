@@ -55,16 +55,6 @@ DESCRIPTION:Resultado Heredia 21 FS: 5 - 2 | 2ª Andaluza Femenina Sénior
 LOCATION:Pabellón Municipal de Casabermeja\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heredia 21 FS vs CV AV El Torcal
-DTSTART:20261130T200000Z
-DTEND:20261130T220000Z
-DTSTAMP:20261125T132734Z
-UID:20261130-Heredia21FSvsCVAVElTorcal@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J6)
-LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CF Arriate vs Heredia 21 FS (3 - 2)
 DTSTART:20261208T180000Z
 DTEND:20261208T200000Z
@@ -85,24 +75,24 @@ DESCRIPTION:Resultado Heredia 21 FS: 2 - 3 | 2ª Andaluza Femenina Sénior
 LOCATION:Pabellón Municipal San Miguel\, Torremolinos (Málaga)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heredia 21 FS vs CV AV El Torcal
+SUMMARY:Heredia 21 FS vs CV AV El Torcal (10 - 0)
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
-DTSTAMP:20261201T030107Z
+DTSTAMP:20261216T093025Z
 UID:20261214-Heredia21FSvsCVAVElTorcal@sportsmlg.com
-DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J6)
+DESCRIPTION:Resultado Heredia 21 FS: 10 - 0 | 2ª Andaluza Femenina Sénio
+ r F.S. (Málaga) - J6
 LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heredia 21 FS vs CD Sampedreño Futsal
-DTSTART:20261220T020000Z
-DTEND:20261220T040000Z
-DTSTAMP:20261125T132734Z
+DTSTART:20261220T113000Z
+DTEND:20261220T133000Z
+DTSTAMP:20261216T093025Z
 UID:20261220-Heredia21FSvsCDSampedreñoFutsal@sportsmlg.com
 DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
- F.S. (Málaga) - J9) (Hora por confirmar)
-LOCATION:Pabellón Cubierto Rubén Ruzafa (Rincón de la Victoria)
+ F.S. (Málaga) - J9)
+LOCATION:Complejo Deportivo de Malvaloca (Pista Ext.)\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heredia 21 FS vs UD Playas de Málaga FS
