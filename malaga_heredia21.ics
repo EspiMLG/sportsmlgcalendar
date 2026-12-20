@@ -266,12 +266,12 @@ DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior
 LOCATION:Complejo Deportivo de Malvaloca (Pista Ext.)\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Rayo Vallecano vs Málaga CF
+SUMMARY:Rayo Vallecano vs Málaga CF (3 - 2)
 DTSTART:20261220T130000Z
 DTEND:20261220T150000Z
-DTSTAMP:20261201T030107Z
+DTSTAMP:20261220T172958Z
 UID:20261220-RayoVallecanovsMálagaCF@sportsmlg.com
-DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 17)
+DESCRIPTION:Resultado Málaga CF: 3 - 2 | LALIGA EA SPORTS - Jornada 17
 LOCATION:Estadio de Vallecas
 END:VEVENT
 BEGIN:VEVENT
