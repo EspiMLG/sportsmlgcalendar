@@ -185,13 +185,13 @@ DESCRIPTION:Resultado Unicaja: 115 - 98 | Liga Endesa (Liga Regular\, Jorn
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Unicaja vs BC Juventus Utena
+SUMMARY:Unicaja vs BC Juventus Utena (89 - 88)
 DTSTART:20261223T193000Z
 DTEND:20261223T213000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261223T234855Z
 UID:20261223-UnicajavsBCJuventusUtena@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Liga Re
- gular\, 1ª Fase))
+DESCRIPTION:Resultado Unicaja: 89 - 88 | Basketball Champions League (Liga
+  Regular\, 1ª Fase)
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
