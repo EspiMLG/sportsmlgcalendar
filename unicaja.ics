@@ -255,6 +255,16 @@ DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Unicaja vs Salon Vilpas/Itelyum Varese
+DTSTART:20270127T193000Z
+DTEND:20270127T213000Z
+DTSTAMP:20261229T202244Z
+UID:20270127-UnicajavsSalonVilpas/ItelyumVarese@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 1))
+LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Unicaja vs Río Breogán
 DTSTART:20270131T113000Z
 DTEND:20270131T133000Z
@@ -265,6 +275,16 @@ DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Alba Berlin / FC Porto vs Unicaja
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+DTSTAMP:20261229T202244Z
+UID:20270203-AlbaBerlin/FCPortovsUnicaja@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 2)) (Hora por confirmar)
+LOCATION:Pabellón de Alba Berlin / FC Porto
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:FIATC Girona vs Unicaja
 DTSTART:20270206T200000Z
 DTEND:20270206T220000Z
@@ -273,6 +293,16 @@ UID:20270206-FIATCGironavsUnicaja@sportsmlg.com
 DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
  21))
 LOCATION:Pavelló Girona Fontajau
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unicaja vs Lietuvos Rytas
+DTSTART:20270209T193000Z
+DTEND:20270209T213000Z
+DTSTAMP:20261229T202244Z
+UID:20270209-UnicajavsLietuvosRytas@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 3))
+LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Unicaja vs UCAM Murcia
@@ -295,6 +325,16 @@ DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada
 LOCATION:Palau Olimpic de Badalona
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Lietuvos Rytas vs Unicaja
+DTSTART:20270310T173000Z
+DTEND:20270310T193000Z
+DTSTAMP:20261229T202244Z
+UID:20270310-LietuvosRytasvsUnicaja@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 4))
+LOCATION:Vilnius Arena
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MoraBanc Andorra vs Unicaja
 DTSTART:20270313T183000Z
 DTEND:20270313T203000Z
@@ -305,6 +345,16 @@ DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada
 LOCATION:Pavelló Toni Martí
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Salon Vilpas/Itelyum Varese vs Unicaja
+DTSTART:20270316T020000Z
+DTEND:20270316T040000Z
+DTSTAMP:20261229T202244Z
+UID:20270316-SalonVilpas/ItelyumVaresevsUnicaja@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 5)) (Hora por confirmar)
+LOCATION:Pabellón de Salon Vilpas/Itelyum Varese
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Unicaja vs Kosner Baskonia
 DTSTART:20270320T200000Z
 DTEND:20270320T220000Z
@@ -312,6 +362,16 @@ DTSTAMP:20261118T102604Z
 UID:20270320-UnicajavsKosnerBaskonia@sportsmlg.com
 DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
  25))
+LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Unicaja vs Alba Berlin / FC Porto
+DTSTART:20270323T190000Z
+DTEND:20270323T210000Z
+DTSTAMP:20261229T202244Z
+UID:20270323-UnicajavsAlbaBerlin/FCPorto@sportsmlg.com
+DESCRIPTION:Próximo partido Unicaja (Basketball Champions League (Round o
+ f 16\, Jornada 6))
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT

@@ -303,6 +303,15 @@ DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 19)
 LOCATION:Mestalla
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Málaga CF vs Real Madrid
+DTSTART:20270116T200000Z
+DTEND:20270116T220000Z
+DTSTAMP:20261229T202245Z
+UID:20270116-MálagaCFvsRealMadrid@sportsmlg.com
+DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 20)
+LOCATION:Estadio La Rosaleda\, Málaga
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CD Cuevas Bajas Atlético vs Heredia 21 FS
 DTSTART:20270117T020000Z
 DTEND:20270117T040000Z
@@ -311,16 +320,6 @@ UID:20270117-CDCuevasBajasAtléticovsHeredia21FS@sportsmlg.com
 DESCRIPTION:Próximo partido Heredia 21 FS (2ª Andaluza Femenina Sénior 
  F.S. (Málaga) - J11) (Hora por confirmar)
 LOCATION:Polideportivo Municipal de Cuevas Bajas\, Málaga
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Málaga CF vs Real Madrid
-DTSTART:20270117T020000Z
-DTEND:20270117T040000Z
-DTSTAMP:20261222T014222Z
-UID:20270117-MálagaCFvsRealMadrid@sportsmlg.com
-DESCRIPTION:Próximo partido Málaga CF (LALIGA EA SPORTS - Jornada 20) (H
- ora por confirmar)
-LOCATION:Estadio La Rosaleda\, Málaga
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Heredia 21 FS vs CD Campillos FS Femenino
