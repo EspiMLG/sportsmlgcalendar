@@ -295,13 +295,13 @@ DESCRIPTION:Resultado Unicaja: 78 - 89 | Liga Endesa (Liga Regular\, Jorna
 LOCATION:Coliseum La Coruña
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Unicaja vs Monbus Obradoiro
+SUMMARY:Unicaja vs Monbus Obradoiro (90 - 83)
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
-DTSTAMP:20261118T102604Z
+DTSTAMP:20261231T003426Z
 UID:20261230-UnicajavsMonbusObradoiro@sportsmlg.com
-DESCRIPTION:Próximo partido Unicaja (Liga Endesa (Liga Regular\, Jornada 
- 15))
+DESCRIPTION:Resultado Unicaja: 90 - 83 | Liga Endesa (Liga Regular\, Jorna
+ da 15)
 LOCATION:Palacio de Deportes José María Martín Carpena\, Málaga
 END:VEVENT
 BEGIN:VEVENT
